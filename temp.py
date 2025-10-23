@@ -1,7 +1,12 @@
 temperature = float(input("enter the temperature "))
 if temperature < 20:
-    print("cold")
+    status = "cold"
 elif 20 <= temperature <= 30:
-    print("normal")
+    status = "normal"
 else:
-    print("hot")
+    status="hot"
+
+    fahrenheit = (temperature*9/5)+32
+    print(f"temperature:{temperature}C")
+    print(f"status:{status}")
+    print(f"temperature in fahrenheit:{fahrenheit}F")
